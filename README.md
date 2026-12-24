@@ -12,6 +12,14 @@ The platform combines machine learning, explainable AI, historical delivery anal
 
 ---
 
+## Live Demo
+
+Access the deployed RouteCast application here:
+
+[**https://routecast-sd5p.onrender.com/**](https://routecast-sd5p.onrender.com/)
+
+---
+
 ## 1. Project Overview
 
 Late deliveries affect customer satisfaction and e-commerce operations.
